@@ -11,9 +11,10 @@ export function Hero() {
       id="inicio"
       aria-labelledby="titulo-inicio"
       tabIndex={-1}
-      className="relative scroll-mt-24 min-h-[min(92vh,760px)] overflow-hidden bg-navy text-white outline-none"
+      className="relative scroll-mt-24 min-h-[min(88vh,720px)] overflow-hidden bg-navy text-white outline-none"
     >
-      <div className="absolute inset-0">
+      {/* Sharp photo — anchored right, milder framing on large screens */}
+      <div className="absolute inset-y-0 right-0 flex w-full items-center justify-end md:w-[68%] lg:w-[60%] xl:w-[54%]">
         <Picture
           webp={ternoWebp}
           jpg={ternoJpg}
@@ -22,18 +23,48 @@ export function Hero() {
           height={663}
           loading="eager"
           fetchPriority="high"
-          className="h-full w-full object-cover object-[72%_28%] md:object-[68%_24%]"
+          className="h-full w-full object-cover object-[56%_22%] md:h-[94%] md:w-auto md:max-h-full md:object-contain md:object-right lg:h-[90%] xl:h-[86%]"
         />
       </div>
+
+      {/* Blur fade on the left, bridging navy → photo */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-[linear-gradient(105deg,rgba(14,28,54,0.97)_0%,rgba(14,28,54,0.94)_34%,rgba(14,28,54,0.72)_52%,rgba(14,28,54,0.38)_72%,rgba(14,28,54,0.22)_100%)] md:bg-[linear-gradient(105deg,rgba(14,28,54,0.97)_0%,rgba(14,28,54,0.92)_28%,rgba(14,28,54,0.62)_48%,rgba(14,28,54,0.28)_68%,rgba(14,28,54,0.12)_100%)]"
+        className="pointer-events-none absolute inset-y-0 left-0 w-[78%] md:w-[62%] lg:w-[56%] xl:w-[50%]"
+      >
+        <div
+          className="absolute inset-0 overflow-hidden"
+          style={{
+            maskImage:
+              'linear-gradient(90deg, black 0%, black 38%, transparent 100%)',
+            WebkitMaskImage:
+              'linear-gradient(90deg, black 0%, black 38%, transparent 100%)',
+          }}
+        >
+          <Picture
+            webp={ternoWebp}
+            jpg={ternoJpg}
+            alt=""
+            width={1120}
+            height={663}
+            loading="eager"
+            fetchPriority="low"
+            className="h-full w-full scale-125 object-cover object-[56%_22%] blur-2xl md:blur-3xl"
+          />
+        </div>
+      </div>
+
+      {/* Soft navy veil for readable copy */}
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 bg-[linear-gradient(90deg,rgba(14,28,54,0.98)_0%,rgba(14,28,54,0.94)_30%,rgba(14,28,54,0.7)_48%,rgba(14,28,54,0.25)_68%,rgba(14,28,54,0.05)_100%)] md:bg-[linear-gradient(96deg,rgba(14,28,54,0.98)_0%,rgba(14,28,54,0.95)_34%,rgba(14,28,54,0.68)_50%,rgba(14,28,54,0.18)_68%,rgba(14,28,54,0)_84%)]"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(217,162,107,0.12),transparent_42%)]"
+        className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(217,162,107,0.1),transparent_40%)]"
       />
-      <div className="relative mx-auto flex min-h-[min(92vh,760px)] max-w-7xl items-center px-5 py-20 md:px-8 md:py-28">
+
+      <div className="relative mx-auto flex min-h-[min(88vh,720px)] max-w-7xl items-center px-5 py-20 md:px-8 md:py-28">
         <div className="animate-fade-up max-w-2xl">
           <p className="text-[12px] font-semibold tracking-[0.18em] text-caramel uppercase md:text-[13px]">
             {copy.hero.kicker}
