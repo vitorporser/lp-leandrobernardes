@@ -1,5 +1,4 @@
 import { Gauge, TrendingUp, Users, Workflow, type LucideIcon } from 'lucide-react'
-import { SteamDivider } from '../components/SteamDivider'
 import { copy } from '../content/copy'
 
 const icons: LucideIcon[] = [Users, Gauge, Workflow, TrendingUp]
@@ -12,7 +11,6 @@ export function Pilares() {
       className="scroll-mt-24 bg-cream"
     >
       <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-24">
-        <SteamDivider />
         <h2
           id="titulo-pilares"
           className="max-w-3xl font-display text-[26px] leading-[1.2] font-bold tracking-[-0.02em] text-navy md:text-[38px]"

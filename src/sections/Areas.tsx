@@ -11,7 +11,6 @@ import {
 import pilaresJpg from '../assets/ilustracao-pilares.jpg'
 import pilaresWebp from '../assets/ilustracao-pilares.webp'
 import { Picture } from '../components/Picture'
-import { SteamDivider } from '../components/SteamDivider'
 import { copy } from '../content/copy'
 
 const icons: LucideIcon[] = [
@@ -32,7 +31,6 @@ export function Areas() {
       className="scroll-mt-24 bg-white"
     >
       <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-24">
-        <SteamDivider />
         <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,520px)_minmax(0,1fr)] lg:gap-14">
           <div className="mx-auto w-full max-w-[520px] overflow-hidden rounded-3xl border border-navy/10">
             <Picture

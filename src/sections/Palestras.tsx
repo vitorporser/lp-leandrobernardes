@@ -1,7 +1,6 @@
 import palestraJpg from '../assets/foto-palestra.jpg'
 import palestraWebp from '../assets/foto-palestra.webp'
 import { Picture } from '../components/Picture'
-import { SteamDivider } from '../components/SteamDivider'
 import { WhatsAppButton } from '../components/WhatsAppButton'
 import { copy } from '../content/copy'
 import { whatsapp } from '../content/links'
@@ -14,7 +13,6 @@ export function Palestras() {
       className="scroll-mt-24 bg-navy text-white"
     >
       <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-24">
-        <SteamDivider />
         <div className="flex flex-col-reverse items-center gap-10 lg:flex-row lg:gap-14">
           <div className="max-w-xl">
             <p className="text-[13px] font-semibold tracking-[0.14em] text-caramel uppercase md:text-sm">

@@ -1,5 +1,4 @@
 import { Linkedin } from 'lucide-react'
-import { SteamDivider } from '../components/SteamDivider'
 import { copy } from '../content/copy'
 import { social } from '../content/links'
 import { track } from '../lib/track'
@@ -12,7 +11,6 @@ export function Trajetoria() {
       className="scroll-mt-24 bg-white"
     >
       <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-24">
-        <SteamDivider />
         <div className="max-w-3xl">
           <p className="text-lg font-semibold tracking-[0.12em] text-teal uppercase">
             {copy.trajetoria.kicker}

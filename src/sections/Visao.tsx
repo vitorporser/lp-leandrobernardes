@@ -1,4 +1,3 @@
-import { SteamDivider } from '../components/SteamDivider'
 import { WhatsAppButton } from '../components/WhatsAppButton'
 import { copy } from '../content/copy'
 import { whatsapp } from '../content/links'
@@ -11,7 +10,6 @@ export function Visao() {
       className="scroll-mt-24 bg-white"
     >
       <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-24">
-        <SteamDivider />
         <div className="max-w-3xl">
           <h2
             id="titulo-visao"

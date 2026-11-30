@@ -1,6 +1,5 @@
 import { Building2, ClipboardCheck, Compass, Mic } from 'lucide-react'
 import { ServiceCard } from '../components/ServiceCard'
-import { SteamDivider } from '../components/SteamDivider'
 import { WhatsAppButton } from '../components/WhatsAppButton'
 import { copy } from '../content/copy'
 import { whatsapp } from '../content/links'
@@ -17,7 +16,6 @@ export function Servicos() {
       className="scroll-mt-24 bg-cream"
     >
       <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-24">
-        <SteamDivider />
         <p className="text-lg font-semibold tracking-[0.12em] text-teal uppercase">
           {cards.kicker}
         </p>
