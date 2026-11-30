@@ -42,7 +42,7 @@ export function FloatingWhatsApp() {
         })
       }
       style={{ bottom: 'calc(1rem + env(safe-area-inset-bottom))' }}
-      className="fixed right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-coffee text-white hover:bg-coffee-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-solid focus-visible:outline-navy sm:w-auto sm:gap-2 sm:px-5"
+      className="fixed right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-coffee text-white shadow-[0_16px_30px_-12px_rgba(127,74,34,0.9)] transition-[transform,background-color] duration-200 hover:-translate-y-0.5 hover:bg-coffee-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-solid focus-visible:outline-navy sm:w-auto sm:gap-2.5 sm:px-5"
     >
       <WhatsAppIcon className="h-6 w-6" />
       <span className="hidden text-base font-semibold sm:inline">

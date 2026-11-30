@@ -30,9 +30,9 @@ export function Areas() {
       aria-labelledby="titulo-areas"
       className="scroll-mt-24 bg-white"
     >
-      <div className="mx-auto max-w-7xl px-5 py-14 md:px-8 md:py-24">
-        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,480px)_minmax(0,1fr)] lg:gap-16">
-          <div className="mx-auto w-full max-w-[480px] overflow-hidden rounded-3xl border border-navy/10 lg:mx-0">
+      <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-28">
+        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,460px)_minmax(0,1fr)] lg:gap-20">
+          <div className="mx-auto w-full max-w-[460px] overflow-hidden rounded-[1.75rem] bg-cream ring-1 ring-navy/8 lg:mx-0">
             <Picture
               webp={pilaresWebp}
               jpg={pilaresJpg}
@@ -45,24 +45,29 @@ export function Areas() {
           <div>
             <h2
               id="titulo-areas"
-              className="font-display text-[26px] leading-[1.2] font-bold tracking-[-0.02em] text-navy md:text-[38px]"
+              className="max-w-[20ch] font-display text-[28px] leading-[1.18] font-bold tracking-[-0.03em] text-navy md:text-[40px]"
             >
               {copy.areas.title}
             </h2>
-            <p className="mt-5 text-base leading-[1.6] text-graphite md:text-lg">
+            <p className="mt-6 max-w-2xl text-base leading-[1.7] text-graphite/90 md:text-lg">
               {copy.areas.text}
             </p>
-            <ul className="mt-8 grid grid-cols-2 gap-x-4 gap-y-5">
+            <ul className="mt-9 grid grid-cols-1 gap-3 sm:grid-cols-2">
               {copy.areas.items.map((name, index) => {
                 const Icon = icons[index]
                 return (
-                  <li key={name} className="flex items-start gap-3">
-                    <Icon
-                      aria-hidden="true"
-                      strokeWidth={1.75}
-                      className="mt-0.5 h-6 w-6 shrink-0 text-teal"
-                    />
-                    <span className="text-base leading-snug font-semibold text-navy">
+                  <li
+                    key={name}
+                    className="flex items-center gap-3 rounded-2xl border border-navy/8 bg-cream/70 px-4 py-3.5"
+                  >
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-teal">
+                      <Icon
+                        aria-hidden="true"
+                        strokeWidth={1.75}
+                        className="h-5 w-5"
+                      />
+                    </span>
+                    <span className="text-[15px] leading-snug font-semibold text-navy md:text-base">
                       {name}
                     </span>
                   </li>

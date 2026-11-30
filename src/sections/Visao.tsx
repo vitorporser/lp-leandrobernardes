@@ -9,22 +9,24 @@ export function Visao() {
       aria-labelledby="titulo-visao"
       className="scroll-mt-24 bg-white"
     >
-      <div className="mx-auto max-w-7xl px-5 py-14 md:px-8 md:py-24">
-        <div className="max-w-3xl">
+      <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-28">
+        <div className="max-w-4xl">
           <h2
             id="titulo-visao"
-            className="font-display text-[26px] leading-[1.2] font-bold tracking-[-0.02em] text-navy md:text-[38px]"
+            className="max-w-[22ch] font-display text-[28px] leading-[1.18] font-bold tracking-[-0.03em] text-navy md:text-[40px]"
           >
             {copy.visao.title}
           </h2>
-          <p className="mt-5 text-base leading-[1.6] text-graphite md:text-lg">
+          <p className="mt-6 max-w-3xl text-base leading-[1.7] text-graphite/90 md:text-lg">
             {copy.visao.text}
           </p>
-          <p className="mt-8 font-display text-[22px] leading-snug font-bold tracking-[-0.02em] text-navy md:text-[28px]">
-            <span className="mb-3 block h-0.5 w-6 bg-caramel" aria-hidden="true" />
-            {copy.visao.highlight}
-          </p>
-          <div className="mt-8">
+          <blockquote className="mt-10 max-w-3xl rounded-[1.5rem] border border-navy/8 bg-cream px-6 py-6 md:px-8 md:py-7">
+            <p className="font-display text-[22px] leading-snug font-bold tracking-[-0.02em] text-navy md:text-[28px]">
+              <span className="mb-4 block h-0.5 w-8 bg-caramel" aria-hidden="true" />
+              {copy.visao.highlight}
+            </p>
+          </blockquote>
+          <div className="mt-9">
             <WhatsAppButton
               href={whatsapp.geral}
               servico="geral"

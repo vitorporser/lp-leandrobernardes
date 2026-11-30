@@ -24,7 +24,7 @@ export function App() {
         {copy.skip}
       </a>
       <Header />
-      <main className="pt-20">
+      <main className="pt-[4.5rem] md:pt-[4.75rem]">
         <Hero />
         <Visao />
         <Servicos />

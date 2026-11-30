@@ -10,30 +10,30 @@ export function Palestras() {
     <section
       id="palestras"
       aria-labelledby="titulo-palestras"
-      className="scroll-mt-24 bg-navy text-white"
+      className="relative scroll-mt-24 overflow-hidden bg-navy text-white"
     >
-      <div className="mx-auto max-w-7xl px-5 py-14 md:px-8 md:py-24">
-        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,320px)] lg:gap-16">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_left,rgba(217,162,107,0.14),transparent_40%),radial-gradient(ellipse_at_bottom_right,rgba(31,111,107,0.14),transparent_45%)]"
+      />
+      <div className="relative mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-28">
+        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,300px)] lg:gap-20">
           <div className="order-2 min-w-0 lg:order-1">
-            <p className="text-[13px] font-semibold tracking-[0.14em] text-caramel uppercase md:text-sm">
+            <p className="text-[12px] font-semibold tracking-[0.18em] text-caramel uppercase md:text-[13px]">
               {copy.palestras.kicker}
             </p>
             <h2
               id="titulo-palestras"
-              className="mt-3 font-display text-[26px] leading-[1.2] font-bold tracking-[-0.02em] text-white md:text-[38px]"
+              className="mt-4 max-w-[18ch] font-display text-[28px] leading-[1.18] font-bold tracking-[-0.03em] text-white md:text-[40px]"
             >
               {copy.palestras.title}
             </h2>
-            <p className="mt-5 text-base leading-[1.6] text-white md:text-lg">
-              {copy.palestras.text1}
-            </p>
-            <p className="mt-4 text-base leading-[1.6] text-white md:text-lg">
-              {copy.palestras.text2}
-            </p>
-            <p className="mt-4 text-base leading-[1.6] text-white md:text-lg">
-              {copy.palestras.text3}
-            </p>
-            <div className="mt-8">
+            <div className="mt-7 max-w-2xl space-y-5 text-base leading-[1.7] text-white/90 md:text-lg">
+              <p>{copy.palestras.text1}</p>
+              <p>{copy.palestras.text2}</p>
+              <p>{copy.palestras.text3}</p>
+            </div>
+            <div className="mt-9">
               <WhatsAppButton
                 href={whatsapp.palestras}
                 servico="palestras"
@@ -46,15 +46,21 @@ export function Palestras() {
               </WhatsAppButton>
             </div>
           </div>
-          <div className="order-1 mx-auto w-full max-w-[320px] lg:order-2 lg:mx-0 lg:justify-self-end">
-            <Picture
-              webp={palestraWebp}
-              jpg={palestraJpg}
-              alt={copy.palestras.alt}
-              width={880}
-              height={880}
-              className="aspect-square w-full rounded-3xl object-cover"
-            />
+          <div className="order-1 mx-auto w-full max-w-[300px] lg:order-2 lg:mx-0 lg:justify-self-end">
+            <div className="relative">
+              <div
+                aria-hidden="true"
+                className="absolute -inset-3 rounded-[2rem] bg-caramel/10 blur-2xl"
+              />
+              <Picture
+                webp={palestraWebp}
+                jpg={palestraJpg}
+                alt={copy.palestras.alt}
+                width={880}
+                height={880}
+                className="relative aspect-square w-full rounded-[1.75rem] object-cover ring-1 ring-white/15"
+              />
+            </div>
           </div>
         </div>
       </div>

@@ -5,7 +5,7 @@ import { copy } from '../content/copy'
 import { whatsapp } from '../content/links'
 
 const anchorClass =
-  'inline-flex min-h-11 w-full items-center justify-center rounded-full bg-coffee px-5 py-3 text-center text-base font-semibold text-white hover:bg-coffee-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-solid focus-visible:outline-navy sm:w-auto'
+  'inline-flex min-h-11 w-full items-center justify-center rounded-full bg-coffee px-6 py-3.5 text-center text-base font-semibold text-white shadow-[0_10px_24px_-16px_rgba(127,74,34,0.85)] transition-[background-color,transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:bg-coffee-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-solid focus-visible:outline-navy sm:w-auto'
 
 export function Servicos() {
   const cards = copy.servicos
@@ -15,17 +15,17 @@ export function Servicos() {
       aria-labelledby="titulo-servicos"
       className="scroll-mt-24 bg-cream"
     >
-      <div className="mx-auto max-w-7xl px-5 py-14 md:px-8 md:py-24">
-        <p className="text-lg font-semibold tracking-[0.12em] text-teal uppercase">
+      <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-28">
+        <p className="text-[13px] font-semibold tracking-[0.16em] text-teal uppercase md:text-sm">
           {cards.kicker}
         </p>
         <h2
           id="titulo-servicos"
-          className="mt-3 max-w-3xl font-display text-[26px] leading-[1.2] font-bold tracking-[-0.02em] text-navy md:text-[38px]"
+          className="mt-4 max-w-3xl font-display text-[28px] leading-[1.18] font-bold tracking-[-0.03em] text-navy md:text-[40px]"
         >
           {cards.title}
         </h2>
-        <div className="mt-10 grid gap-5 md:grid-cols-2">
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
           <ServiceCard
             icon={Compass}
             titleId="servico-mentoria"

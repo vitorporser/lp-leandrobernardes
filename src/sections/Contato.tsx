@@ -9,20 +9,30 @@ export function Contato() {
     <section
       id="contato"
       aria-labelledby="titulo-contato"
-      className="scroll-mt-24 bg-navy-deep text-white"
+      className="relative scroll-mt-24 overflow-hidden bg-navy-deep text-white"
     >
-      <div className="mx-auto max-w-3xl px-5 py-16 text-center md:px-8 md:py-24">
-        <Coffee aria-hidden="true" strokeWidth={1.75} className="mx-auto h-8 w-8 text-caramel" />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(217,162,107,0.12),transparent_55%)]"
+      />
+      <div className="relative mx-auto max-w-3xl px-5 py-20 text-center md:px-8 md:py-28">
+        <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-caramel/30 bg-white/5">
+          <Coffee
+            aria-hidden="true"
+            strokeWidth={1.75}
+            className="h-7 w-7 text-caramel"
+          />
+        </div>
         <h2
           id="titulo-contato"
-          className="mt-5 font-display text-[26px] leading-[1.2] font-bold tracking-[-0.02em] text-white md:text-[38px]"
+          className="mt-7 font-display text-[28px] leading-[1.18] font-bold tracking-[-0.03em] text-white md:text-[40px]"
         >
           {copy.contato.title}
         </h2>
-        <p className="mt-5 text-base leading-[1.6] text-white md:text-lg">
+        <p className="mx-auto mt-6 max-w-xl text-base leading-[1.7] text-white/85 md:text-lg">
           {copy.contato.text}
         </p>
-        <div className="mt-8">
+        <div className="mt-9">
           <WhatsAppButton
             href={whatsapp.cafe}
             servico="cafe"
@@ -34,12 +44,12 @@ export function Contato() {
             {copy.buttons.cafe}
           </WhatsAppButton>
         </div>
-        <p className="mt-6 text-base text-white md:text-lg">
+        <p className="mt-7 text-base text-white/80 md:text-lg">
           {copy.contato.phoneLead}{' '}
           <a
             href={phone.tel}
             onClick={() => track('phone_click', { posicao: 'cta_final' })}
-            className="inline-flex min-h-11 items-center font-semibold text-caramel underline decoration-caramel/70 underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-solid focus-visible:outline-caramel"
+            className="inline-flex min-h-11 items-center font-semibold text-caramel underline decoration-caramel/50 underline-offset-[6px] transition-colors hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-solid focus-visible:outline-caramel"
           >
             {phone.display}
           </a>
