@@ -13,8 +13,8 @@ export function Palestras() {
       className="scroll-mt-24 bg-navy text-white"
     >
       <div className="mx-auto max-w-7xl px-5 py-14 md:px-8 md:py-24">
-        <div className="flex flex-col-reverse items-center gap-10 lg:flex-row lg:items-center lg:gap-16">
-          <div className="min-w-0 flex-1 lg:max-w-none">
+        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,320px)] lg:gap-16">
+          <div className="order-2 min-w-0 lg:order-1">
             <p className="text-[13px] font-semibold tracking-[0.14em] text-caramel uppercase md:text-sm">
               {copy.palestras.kicker}
             </p>
@@ -46,14 +46,16 @@ export function Palestras() {
               </WhatsAppButton>
             </div>
           </div>
-          <Picture
-            webp={palestraWebp}
-            jpg={palestraJpg}
-            alt={copy.palestras.alt}
-            width={880}
-            height={880}
-            className="mx-auto aspect-square w-full max-w-[420px] shrink-0 rounded-3xl object-cover lg:mx-0"
-          />
+          <div className="order-1 mx-auto w-full max-w-[320px] lg:order-2 lg:mx-0 lg:justify-self-end">
+            <Picture
+              webp={palestraWebp}
+              jpg={palestraJpg}
+              alt={copy.palestras.alt}
+              width={880}
+              height={880}
+              className="aspect-square w-full rounded-3xl object-cover"
+            />
+          </div>
         </div>
       </div>
     </section>
