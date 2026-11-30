@@ -1,27 +1,7 @@
-import {
-  FileText,
-  Handshake,
-  PiggyBank,
-  ShieldCheck,
-  SprayCan,
-  Users,
-  Wrench,
-  type LucideIcon,
-} from 'lucide-react'
 import pilaresJpg from '../assets/ilustracao-pilares.jpg'
 import pilaresWebp from '../assets/ilustracao-pilares.webp'
 import { Picture } from '../components/Picture'
 import { copy } from '../content/copy'
-
-const icons: LucideIcon[] = [
-  ShieldCheck,
-  SprayCan,
-  Wrench,
-  Users,
-  Handshake,
-  PiggyBank,
-  FileText,
-]
 
 export function Areas() {
   return (
@@ -52,28 +32,6 @@ export function Areas() {
             <p className="mt-5 max-w-xl text-base leading-[1.7] text-graphite/90 md:text-[17px]">
               {copy.areas.text}
             </p>
-            <ul className="mt-7 grid grid-cols-1 gap-2 sm:grid-cols-2">
-              {copy.areas.items.map((name, index) => {
-                const Icon = icons[index]
-                return (
-                  <li
-                    key={name}
-                    className="flex items-center gap-2.5 rounded-xl border border-navy/8 bg-cream/70 px-3 py-2.5"
-                  >
-                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white text-teal">
-                      <Icon
-                        aria-hidden="true"
-                        strokeWidth={1.75}
-                        className="h-4 w-4"
-                      />
-                    </span>
-                    <span className="text-[13px] leading-snug font-semibold text-navy md:text-sm">
-                      {name}
-                    </span>
-                  </li>
-                )
-              })}
-            </ul>
           </div>
         </div>
       </div>
