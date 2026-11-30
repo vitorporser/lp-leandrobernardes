@@ -14,10 +14,19 @@ export function Hero() {
       className="relative scroll-mt-24 min-h-[min(88vh,720px)] overflow-hidden bg-navy text-white outline-none"
     >
       {/*
-        Full-bleed photo — no left panel edge under the copy.
-        Subject stays on the right via object-position; navy veil owns the left.
+        Native aspect at full height = no zoom/crop.
+        Flush right. Left side of the photo dissolves to transparent via mask,
+        so the panel edge never reads as a hard seam behind the copy.
       */}
-      <div className="absolute inset-0 z-0">
+      <div
+        className="absolute inset-y-0 right-0 z-0 h-full max-w-full aspect-[1120/663]"
+        style={{
+          maskImage:
+            'linear-gradient(90deg, transparent 0%, transparent 10%, rgba(0,0,0,0.25) 22%, rgba(0,0,0,0.7) 34%, black 48%, black 100%)',
+          WebkitMaskImage:
+            'linear-gradient(90deg, transparent 0%, transparent 10%, rgba(0,0,0,0.25) 22%, rgba(0,0,0,0.7) 34%, black 48%, black 100%)',
+        }}
+      >
         <Picture
           webp={ternoWebp}
           jpg={ternoJpg}
@@ -26,20 +35,17 @@ export function Hero() {
           height={663}
           loading="eager"
           fetchPriority="high"
-          className="absolute inset-0 h-full w-full max-w-none object-cover object-[68%_22%] md:object-[70%_20%] lg:object-[72%_18%]"
+          className="absolute inset-0 h-full w-full max-w-none object-cover object-center"
         />
       </div>
 
-      {/*
-        Solid navy over the copy column, then a softer/shorter fade so the
-        portrait stays bright on the right with no hard seam.
-      */}
+      {/* Solid navy over the copy; soft join into the already-masked photo */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 z-[1]"
+        className="absolute inset-0 z-[1] pointer-events-none"
         style={{
           background:
-            'linear-gradient(90deg, #14284b 0%, #14284b 42%, rgba(20,40,75,0.88) 54%, rgba(20,40,75,0.45) 66%, rgba(20,40,75,0.12) 78%, rgba(20,40,75,0) 90%)',
+            'linear-gradient(90deg, #14284b 0%, #14284b 32%, rgba(20,40,75,0.75) 44%, rgba(20,40,75,0.3) 56%, rgba(20,40,75,0) 70%)',
         }}
       />
 
