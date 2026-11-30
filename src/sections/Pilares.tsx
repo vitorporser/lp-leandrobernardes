@@ -35,10 +35,7 @@ export function Pilares() {
                     className="h-5 w-5"
                   />
                 </div>
-                <p className="mt-5 text-xs font-semibold tracking-[0.14em] text-caramel uppercase">
-                  {String(index + 1).padStart(2, '0')}
-                </p>
-                <h3 className="mt-2 font-display text-[20px] leading-snug font-bold tracking-[-0.02em] text-navy">
+                <h3 className="mt-5 font-display text-[20px] leading-snug font-bold tracking-[-0.02em] text-navy">
                   {item}
                 </h3>
               </li>
