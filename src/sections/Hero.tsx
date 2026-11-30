@@ -31,23 +31,15 @@ export function Hero() {
       </div>
 
       {/*
-        Opaque navy through the text column, then a long soft fade into the photo.
-        Color matches --color-navy (#14284b) exactly so no seam can show.
+        Solid navy over the copy column, then a softer/shorter fade so the
+        portrait stays bright on the right with no hard seam.
       */}
       <div
         aria-hidden="true"
         className="absolute inset-0 z-[1]"
         style={{
           background:
-            'linear-gradient(90deg, #14284b 0%, #14284b 34%, rgba(20,40,75,0.94) 46%, rgba(20,40,75,0.72) 56%, rgba(20,40,75,0.38) 68%, rgba(20,40,75,0.12) 80%, rgba(20,40,75,0) 92%)',
-        }}
-      />
-      <div
-        aria-hidden="true"
-        className="absolute inset-0 z-[1] hidden md:block"
-        style={{
-          background:
-            'linear-gradient(90deg, #14284b 0%, #14284b 36%, rgba(20,40,75,0.92) 48%, rgba(20,40,75,0.65) 58%, rgba(20,40,75,0.28) 70%, rgba(20,40,75,0.08) 82%, rgba(20,40,75,0) 94%)',
+            'linear-gradient(90deg, #14284b 0%, #14284b 42%, rgba(20,40,75,0.88) 54%, rgba(20,40,75,0.45) 66%, rgba(20,40,75,0.12) 78%, rgba(20,40,75,0) 90%)',
         }}
       />
 
