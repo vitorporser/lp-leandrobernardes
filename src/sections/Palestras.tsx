@@ -17,7 +17,7 @@ export function Palestras() {
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_left,rgba(217,162,107,0.14),transparent_40%),radial-gradient(ellipse_at_bottom_right,rgba(31,111,107,0.14),transparent_45%)]"
       />
       <div className="relative mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-28">
-        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,300px)] lg:gap-20">
+        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-14 xl:gap-20">
           <div className="order-2 min-w-0 lg:order-1">
             <p className="text-[12px] font-semibold tracking-[0.18em] text-caramel uppercase md:text-[13px]">
               {copy.palestras.kicker}
@@ -28,7 +28,7 @@ export function Palestras() {
             >
               {copy.palestras.title}
             </h2>
-            <div className="mt-7 max-w-2xl space-y-5 text-base leading-[1.7] text-white/90 md:text-lg">
+            <div className="mt-7 max-w-xl space-y-5 text-base leading-[1.7] text-white/90 md:text-lg">
               <p>{copy.palestras.text1}</p>
               <p>{copy.palestras.text2}</p>
               <p>{copy.palestras.text3}</p>
@@ -46,11 +46,11 @@ export function Palestras() {
               </WhatsAppButton>
             </div>
           </div>
-          <div className="order-1 mx-auto w-full max-w-[300px] lg:order-2 lg:mx-0 lg:justify-self-end">
+          <div className="order-1 mx-auto w-full max-w-[420px] lg:order-2 lg:mx-0 lg:max-w-[480px] lg:justify-self-end">
             <div className="relative">
               <div
                 aria-hidden="true"
-                className="absolute -inset-3 rounded-[2rem] bg-caramel/10 blur-2xl"
+                className="absolute -inset-4 rounded-[2rem] bg-caramel/12 blur-2xl"
               />
               <Picture
                 webp={palestraWebp}
@@ -58,7 +58,7 @@ export function Palestras() {
                 alt={copy.palestras.alt}
                 width={880}
                 height={880}
-                className="relative aspect-square w-full rounded-[1.75rem] object-cover ring-1 ring-white/15"
+                className="relative aspect-[4/5] w-full rounded-[1.75rem] object-cover object-[center_18%] ring-1 ring-white/15"
               />
             </div>
           </div>
