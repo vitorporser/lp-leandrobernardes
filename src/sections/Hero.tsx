@@ -1,9 +1,10 @@
-import ternoJpg from '../assets/foto-terno.jpg'
-import ternoWebp from '../assets/foto-terno.webp'
 import { Picture } from '../components/Picture'
 import { WhatsAppButton } from '../components/WhatsAppButton'
 import { copy } from '../content/copy'
 import { whatsapp } from '../content/links'
+
+const ternoJpg = './foto-terno.jpg'
+const ternoWebp = './foto-terno.webp'
 
 export function Hero() {
   return (
