@@ -7,7 +7,7 @@ import { track } from '../lib/track'
 export function Footer() {
   return (
     <footer className="border-t border-white/10 bg-navy-deep pb-24 text-white">
-      <div className="mx-auto max-w-6xl px-5 py-12 md:px-8">
+      <div className="mx-auto max-w-7xl px-5 py-12 md:px-8">
         <Wordmark variant="dark" />
         <p className="mt-6 max-w-xl text-base leading-[1.6] text-white md:text-lg">
           {copy.footer.text}

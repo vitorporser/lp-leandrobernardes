@@ -13,7 +13,7 @@ export function Hero() {
       tabIndex={-1}
       className="scroll-mt-24 bg-navy text-white outline-none"
     >
-      <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-12 md:px-8 md:py-20 lg:grid-cols-[minmax(0,1fr)_minmax(0,560px)] lg:gap-14">
+      <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-12 md:px-8 md:py-20 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,520px)] lg:gap-16">
         <div>
           <p className="text-[13px] font-semibold tracking-[0.14em] text-caramel uppercase md:text-sm">
             {copy.hero.kicker}
@@ -24,7 +24,7 @@ export function Hero() {
           >
             {copy.hero.title}
           </h1>
-          <p className="mt-5 max-w-xl text-base leading-[1.6] text-white md:text-lg">
+          <p className="mt-5 max-w-2xl text-base leading-[1.6] text-white md:text-lg">
             {copy.hero.subtitle}
           </p>
           <p className="mt-4 text-base font-medium text-white/80 md:text-lg">
@@ -57,7 +57,7 @@ export function Hero() {
           height={663}
           loading="eager"
           fetchPriority="high"
-          className="mx-auto aspect-[4/3] w-full max-w-[560px] rounded-3xl object-cover object-[60%_30%]"
+          className="mx-auto aspect-[4/3] w-full max-w-[520px] rounded-3xl object-cover object-[60%_30%] lg:mx-0"
         />
       </div>
     </section>

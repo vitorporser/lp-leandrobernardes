@@ -12,9 +12,9 @@ export function Palestras() {
       aria-labelledby="titulo-palestras"
       className="scroll-mt-24 bg-navy text-white"
     >
-      <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-24">
-        <div className="flex flex-col-reverse items-center gap-10 lg:flex-row lg:gap-14">
-          <div className="max-w-xl">
+      <div className="mx-auto max-w-7xl px-5 py-14 md:px-8 md:py-24">
+        <div className="flex flex-col-reverse items-center gap-10 lg:flex-row lg:items-center lg:gap-16">
+          <div className="min-w-0 flex-1 lg:max-w-none">
             <p className="text-[13px] font-semibold tracking-[0.14em] text-caramel uppercase md:text-sm">
               {copy.palestras.kicker}
             </p>
@@ -52,7 +52,7 @@ export function Palestras() {
             alt={copy.palestras.alt}
             width={880}
             height={880}
-            className="mx-auto aspect-square w-full max-w-[440px] rounded-3xl object-cover"
+            className="mx-auto aspect-square w-full max-w-[420px] shrink-0 rounded-3xl object-cover lg:mx-0"
           />
         </div>
       </div>

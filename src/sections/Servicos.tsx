@@ -15,7 +15,7 @@ export function Servicos() {
       aria-labelledby="titulo-servicos"
       className="scroll-mt-24 bg-cream"
     >
-      <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-24">
+      <div className="mx-auto max-w-7xl px-5 py-14 md:px-8 md:py-24">
         <p className="text-lg font-semibold tracking-[0.12em] text-teal uppercase">
           {cards.kicker}
         </p>

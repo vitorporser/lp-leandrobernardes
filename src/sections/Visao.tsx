@@ -9,7 +9,7 @@ export function Visao() {
       aria-labelledby="titulo-visao"
       className="scroll-mt-24 bg-white"
     >
-      <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-24">
+      <div className="mx-auto max-w-7xl px-5 py-14 md:px-8 md:py-24">
         <div className="max-w-3xl">
           <h2
             id="titulo-visao"

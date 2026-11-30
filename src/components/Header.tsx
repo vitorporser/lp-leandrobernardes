@@ -25,7 +25,7 @@ export function Header() {
     <header
       className={`fixed inset-x-0 top-0 z-50 bg-white ${scrolled ? 'border-b border-navy/10' : 'border-b border-transparent'}`}
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-5 py-3 md:px-8">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-5 py-3 md:px-8">
         <Wordmark variant="light" hideDescriptorBelow400 />
         <div className="flex items-center gap-6">
           <nav aria-label="Seções" className="hidden lg:block">

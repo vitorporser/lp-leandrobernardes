@@ -30,9 +30,9 @@ export function Areas() {
       aria-labelledby="titulo-areas"
       className="scroll-mt-24 bg-white"
     >
-      <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-24">
-        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,520px)_minmax(0,1fr)] lg:gap-14">
-          <div className="mx-auto w-full max-w-[520px] overflow-hidden rounded-3xl border border-navy/10">
+      <div className="mx-auto max-w-7xl px-5 py-14 md:px-8 md:py-24">
+        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,480px)_minmax(0,1fr)] lg:gap-16">
+          <div className="mx-auto w-full max-w-[480px] overflow-hidden rounded-3xl border border-navy/10 lg:mx-0">
             <Picture
               webp={pilaresWebp}
               jpg={pilaresJpg}
