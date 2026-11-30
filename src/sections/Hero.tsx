@@ -11,69 +11,67 @@ export function Hero() {
       id="inicio"
       aria-labelledby="titulo-inicio"
       tabIndex={-1}
-      className="@container relative scroll-mt-24 min-h-[min(88vh,720px)] overflow-hidden bg-navy text-white outline-none"
+      className="relative scroll-mt-24 min-h-[min(88vh,720px)] overflow-hidden bg-navy text-white outline-none"
     >
       {/*
-        Full-height panel in the photo’s native aspect — no width crop.
-        On wide screens, shift left using spare horizontal space so it isn’t stuck to the right.
+        Full-height, native aspect, flush to the right (no right gap).
+        Left edge is covered by a solid navy→transparent gradient matching bg-navy,
+        so the photo seam never shows.
       */}
-      <div
-        className="absolute inset-y-0 z-0 h-full max-w-full aspect-[1120/663]"
-        style={{
-          right: 'max(0px, calc((100cqw - 100cqh * 1120 / 663) * 0.4))',
-        }}
-      >
+      <div className="absolute inset-y-0 right-0 z-0 h-full max-w-full aspect-[1120/663]">
+        <Picture
+          webp={ternoWebp}
+          jpg={ternoJpg}
+          alt={copy.hero.alt}
+          width={1120}
+          height={663}
+          loading="eager"
+          fetchPriority="high"
+          className="absolute inset-0 h-full w-full max-w-none object-cover object-center"
+        />
+
+        {/* Seam cover: solid navy at the photo’s left edge, soft into the subject */}
         <div
+          aria-hidden="true"
           className="absolute inset-0"
           style={{
+            background:
+              'linear-gradient(90deg, #14284b 0%, #14284b 6%, rgba(20,40,75,0.92) 16%, rgba(20,40,75,0.55) 28%, rgba(20,40,75,0.18) 40%, rgba(20,40,75,0) 52%)',
+          }}
+        />
+      </div>
+
+      {/* Extra soft blur just over the seam zone */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-y-0 right-0 z-[1] h-full max-w-full aspect-[1120/663]"
+      >
+        <div
+          className="absolute inset-y-0 left-0 w-[42%] overflow-hidden"
+          style={{
             maskImage:
-              'linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.4) 7%, black 20%, black 100%)',
+              'linear-gradient(90deg, black 0%, black 45%, transparent 100%)',
             WebkitMaskImage:
-              'linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.4) 7%, black 20%, black 100%)',
+              'linear-gradient(90deg, black 0%, black 45%, transparent 100%)',
           }}
         >
           <Picture
             webp={ternoWebp}
             jpg={ternoJpg}
-            alt={copy.hero.alt}
+            alt=""
             width={1120}
             height={663}
             loading="eager"
-            fetchPriority="high"
-            className="absolute inset-0 h-full w-full max-w-none object-cover object-center"
+            fetchPriority="low"
+            className="absolute inset-0 h-full w-full max-w-none scale-110 object-cover object-center blur-3xl opacity-60"
           />
-        </div>
-
-        {/* Blur bloom from the photo’s left edge */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-y-0 right-full w-[min(22vw,220px)] overflow-hidden"
-          style={{
-            maskImage:
-              'linear-gradient(90deg, transparent 0%, black 50%, black 100%)',
-            WebkitMaskImage:
-              'linear-gradient(90deg, transparent 0%, black 50%, black 100%)',
-          }}
-        >
-          <div className="absolute inset-y-0 right-0 h-full aspect-[1120/663]">
-            <Picture
-              webp={ternoWebp}
-              jpg={ternoJpg}
-              alt=""
-              width={1120}
-              height={663}
-              loading="eager"
-              fetchPriority="low"
-              className="h-full w-full max-w-none scale-125 object-cover object-center blur-3xl opacity-75"
-            />
-          </div>
         </div>
       </div>
 
-      {/* Navy veil for readable copy */}
+      {/* Copy veil on the left of the section */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 z-[2] bg-[linear-gradient(90deg,rgba(14,28,54,0.98)_0%,rgba(14,28,54,0.95)_28%,rgba(14,28,54,0.72)_44%,rgba(14,28,54,0.28)_58%,rgba(14,28,54,0)_72%)] md:bg-[linear-gradient(90deg,rgba(14,28,54,0.98)_0%,rgba(14,28,54,0.95)_30%,rgba(14,28,54,0.7)_46%,rgba(14,28,54,0.25)_60%,rgba(14,28,54,0)_74%)]"
+        className="absolute inset-0 z-[2] bg-[linear-gradient(90deg,rgba(20,40,75,0.98)_0%,rgba(20,40,75,0.94)_26%,rgba(20,40,75,0.7)_42%,rgba(20,40,75,0.25)_56%,rgba(20,40,75,0)_70%)]"
       />
 
       <div className="relative z-[3] mx-auto flex min-h-[min(88vh,720px)] max-w-7xl items-center px-5 py-20 md:px-8 md:py-28">
