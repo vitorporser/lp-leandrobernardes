@@ -14,10 +14,10 @@ export function Hero() {
       className="relative scroll-mt-24 min-h-[min(88vh,720px)] overflow-hidden bg-navy text-white outline-none"
     >
       {/*
-        Full section height, natural aspect (no crop zoom), anchored right.
-        Width grows from the right so large screens show more of the photo, not a tight face crop.
+        Right-anchored panel matching the photo aspect ratio at full section height.
+        object-cover fills edge-to-edge with no letterbox and almost no crop/zoom.
       */}
-      <div className="absolute inset-y-0 right-0 z-0 flex justify-end">
+      <div className="absolute inset-y-0 right-0 z-0 h-full aspect-[1120/663]">
         <Picture
           webp={ternoWebp}
           jpg={ternoJpg}
@@ -26,7 +26,7 @@ export function Hero() {
           height={663}
           loading="eager"
           fetchPriority="high"
-          className="h-full w-auto max-w-none object-contain object-right"
+          className="h-full w-full max-w-none object-cover object-center"
         />
       </div>
 
@@ -44,7 +44,7 @@ export function Hero() {
               'linear-gradient(90deg, black 0%, black 45%, transparent 100%)',
           }}
         >
-          <div className="absolute inset-y-0 right-0 flex h-full justify-end">
+          <div className="absolute inset-y-0 right-0 h-full aspect-[1120/663]">
             <Picture
               webp={ternoWebp}
               jpg={ternoJpg}
@@ -53,7 +53,7 @@ export function Hero() {
               height={663}
               loading="eager"
               fetchPriority="low"
-              className="h-full w-auto max-w-none scale-110 object-contain object-right blur-2xl md:blur-3xl"
+              className="h-full w-full max-w-none scale-110 object-cover object-center blur-2xl md:blur-3xl"
             />
           </div>
         </div>

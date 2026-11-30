@@ -20,7 +20,7 @@ export function Picture({
   fetchPriority = 'auto',
 }: Props) {
   return (
-    <picture>
+    <picture className="contents">
       <source srcSet={webp} type="image/webp" />
       <img
         src={jpg}
