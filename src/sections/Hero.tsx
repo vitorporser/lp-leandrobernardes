@@ -35,7 +35,7 @@ export function Hero() {
           height={663}
           loading="eager"
           fetchPriority="high"
-          className="h-full w-full max-w-none object-cover object-[62%_22%] md:object-[58%_20%]"
+          className="absolute inset-0 h-full w-full max-w-none object-cover object-[62%_22%] md:object-[58%_20%]"
         />
       </div>
 
@@ -58,7 +58,7 @@ export function Hero() {
           height={663}
           loading="eager"
           fetchPriority="low"
-          className="h-full w-full max-w-none scale-110 object-cover object-[62%_22%] blur-3xl opacity-70 md:object-[58%_20%]"
+          className="absolute inset-0 h-full w-full max-w-none scale-110 object-cover object-[62%_22%] blur-3xl opacity-70 md:object-[58%_20%]"
         />
       </div>
 

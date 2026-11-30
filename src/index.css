@@ -51,9 +51,11 @@ body {
   color: var(--color-navy-deep);
 }
 
-img {
-  max-width: 100%;
-  height: auto;
+@layer base {
+  img {
+    max-width: 100%;
+    height: auto;
+  }
 }
 
 @keyframes fade-up {
