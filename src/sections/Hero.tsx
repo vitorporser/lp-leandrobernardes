@@ -13,8 +13,11 @@ export function Hero() {
       tabIndex={-1}
       className="relative scroll-mt-24 min-h-[min(88vh,720px)] overflow-hidden bg-navy text-white outline-none"
     >
-      {/* Background photo — full section height */}
-      <div className="absolute inset-0">
+      {/*
+        Full section height, natural aspect (no crop zoom), anchored right.
+        Width grows from the right so large screens show more of the photo, not a tight face crop.
+      */}
+      <div className="absolute inset-y-0 right-0 z-0 flex justify-end">
         <Picture
           webp={ternoWebp}
           jpg={ternoJpg}
@@ -23,39 +26,46 @@ export function Hero() {
           height={663}
           loading="eager"
           fetchPriority="high"
-          className="h-full w-full object-cover object-[70%_24%] md:object-[72%_22%] lg:object-[74%_20%]"
+          className="h-full w-auto max-w-none object-contain object-right"
         />
       </div>
 
-      {/* Left fade: soft blur + navy veil joining photo into the copy side */}
+      {/* Blur fade on the left edge of the photo → navy */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0"
+        className="pointer-events-none absolute inset-y-0 left-0 z-[1] w-[70%] md:w-[58%] lg:w-[52%] xl:w-[48%]"
       >
         <div
-          className="absolute inset-y-0 left-0 w-[62%] overflow-hidden md:w-[56%] lg:w-[52%]"
+          className="absolute inset-0 overflow-hidden"
           style={{
             maskImage:
-              'linear-gradient(90deg, black 0%, black 55%, transparent 100%)',
+              'linear-gradient(90deg, black 0%, black 45%, transparent 100%)',
             WebkitMaskImage:
-              'linear-gradient(90deg, black 0%, black 55%, transparent 100%)',
+              'linear-gradient(90deg, black 0%, black 45%, transparent 100%)',
           }}
         >
-          <Picture
-            webp={ternoWebp}
-            jpg={ternoJpg}
-            alt=""
-            width={1120}
-            height={663}
-            loading="eager"
-            fetchPriority="low"
-            className="h-full w-full scale-110 object-cover object-[70%_24%] blur-2xl md:object-[72%_22%] md:blur-3xl"
-          />
+          <div className="absolute inset-y-0 right-0 flex h-full justify-end">
+            <Picture
+              webp={ternoWebp}
+              jpg={ternoJpg}
+              alt=""
+              width={1120}
+              height={663}
+              loading="eager"
+              fetchPriority="low"
+              className="h-full w-auto max-w-none scale-110 object-contain object-right blur-2xl md:blur-3xl"
+            />
+          </div>
         </div>
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(14,28,54,0.97)_0%,rgba(14,28,54,0.92)_28%,rgba(14,28,54,0.62)_48%,rgba(14,28,54,0.22)_68%,rgba(14,28,54,0)_86%)] md:bg-[linear-gradient(90deg,rgba(14,28,54,0.97)_0%,rgba(14,28,54,0.9)_30%,rgba(14,28,54,0.55)_50%,rgba(14,28,54,0.16)_70%,rgba(14,28,54,0)_88%)]" />
       </div>
 
-      <div className="relative mx-auto flex min-h-[min(88vh,720px)] max-w-7xl items-center px-5 py-20 md:px-8 md:py-28">
+      {/* Soft navy veil so copy stays readable over the left fade */}
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 z-[2] bg-[linear-gradient(90deg,rgba(14,28,54,0.98)_0%,rgba(14,28,54,0.94)_34%,rgba(14,28,54,0.62)_52%,rgba(14,28,54,0.2)_70%,rgba(14,28,54,0)_86%)] md:bg-[linear-gradient(90deg,rgba(14,28,54,0.98)_0%,rgba(14,28,54,0.92)_36%,rgba(14,28,54,0.55)_54%,rgba(14,28,54,0.14)_72%,rgba(14,28,54,0)_88%)]"
+      />
+
+      <div className="relative z-[3] mx-auto flex min-h-[min(88vh,720px)] max-w-7xl items-center px-5 py-20 md:px-8 md:py-28">
         <div className="animate-fade-up max-w-2xl">
           <p className="text-[12px] font-semibold tracking-[0.18em] text-caramel uppercase md:text-[13px]">
             {copy.hero.kicker}
