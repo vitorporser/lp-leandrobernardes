@@ -5,7 +5,7 @@ import { copy } from '../content/copy'
 import { whatsapp } from '../content/links'
 
 const anchorClass =
-  'inline-flex min-h-11 w-full items-center justify-center rounded-full bg-coffee px-6 py-3.5 text-center text-base font-semibold text-white shadow-[0_10px_24px_-16px_rgba(127,74,34,0.85)] transition-[background-color,transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:bg-coffee-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-solid focus-visible:outline-navy sm:w-auto'
+  'inline-flex min-h-11 w-full items-center justify-center rounded-full bg-coffee px-5 py-3.5 text-center text-[15px] leading-snug font-semibold text-balance text-white shadow-[0_10px_24px_-16px_rgba(127,74,34,0.85)] transition-[background-color,transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:bg-coffee-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-solid focus-visible:outline-navy sm:w-auto sm:px-6 sm:text-base'
 
 export function Servicos() {
   const cards = copy.servicos

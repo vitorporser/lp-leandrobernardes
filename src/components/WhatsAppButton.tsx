@@ -42,10 +42,10 @@ export function WhatsAppButton({
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => track('whatsapp_click', { servico, posicao, botao })}
-      className={`inline-flex min-h-11 items-center justify-center gap-2.5 rounded-full bg-coffee px-6 py-3.5 text-center text-base font-semibold text-white shadow-[0_10px_24px_-16px_rgba(127,74,34,0.85)] transition-[background-color,transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:bg-coffee-hover hover:shadow-[0_16px_28px_-16px_rgba(127,74,34,0.9)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-solid ${outline} ${className}`}
+      className={`inline-flex min-h-11 items-center justify-center gap-2.5 rounded-full bg-coffee px-5 py-3.5 text-center text-[15px] leading-snug font-semibold text-balance text-white shadow-[0_10px_24px_-16px_rgba(127,74,34,0.85)] transition-[background-color,transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:bg-coffee-hover hover:shadow-[0_16px_28px_-16px_rgba(127,74,34,0.9)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-solid sm:px-6 sm:text-base ${outline} ${className}`}
     >
-      <WhatsAppIcon />
-      <span>{children}</span>
+      <WhatsAppIcon className="h-5 w-5 shrink-0" />
+      <span className="min-w-0">{children}</span>
       <span className="sr-only">{copy.newTab}</span>
     </a>
   )

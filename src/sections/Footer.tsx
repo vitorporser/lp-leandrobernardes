@@ -6,7 +6,7 @@ import { track } from '../lib/track'
 
 export function Footer() {
   return (
-    <footer className="bg-navy-deep pb-24 text-white">
+    <footer className="bg-navy-deep pb-20 text-white md:pb-10">
       <div className="mx-auto max-w-7xl border-t border-white/10 px-5 py-14 md:px-8 md:py-16">
         <div className="grid gap-10 md:grid-cols-[1.2fr_0.8fr] md:items-start md:gap-16">
           <div>
